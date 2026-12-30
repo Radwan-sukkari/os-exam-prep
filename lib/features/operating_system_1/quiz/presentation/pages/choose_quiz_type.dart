@@ -38,7 +38,7 @@ class ChooseQuizTypeScreen extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   SecondButton(
-                    name: 'اسئلة الموقع OSI',
+                    name: 'اسئلة الموقع OS',
                     function: () {
                       subjectType == "1"
                           ? context

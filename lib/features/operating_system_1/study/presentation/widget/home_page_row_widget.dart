@@ -26,7 +26,7 @@ class HomePageRowWidget extends StatelessWidget {
       children: [
         isFirstRow == true
             ? ContainerRowCard(
-                firstText: 'الموقع osi',
+                firstText: 'الموقع Os',
                 secondText: 'اسئلة ',
                 thirdText: 'كويز  ',
                 firstOnTap: questionOsiFunction,

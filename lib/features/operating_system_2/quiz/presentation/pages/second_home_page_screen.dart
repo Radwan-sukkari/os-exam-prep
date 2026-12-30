@@ -34,7 +34,7 @@ class SecondHomePageScreen extends StatelessWidget {
                     padding: EdgeInsets.symmetric(horizontal: width(20)),
                     child: AboutSubjectContainer(
                       title1: " قم  باختبار  شامل  لكافة ",
-                      title2: '     فصول  osi  ',
+                      title2: '     فصول  os  ',
                       function: () {
                         showDialog(
                           context: context,

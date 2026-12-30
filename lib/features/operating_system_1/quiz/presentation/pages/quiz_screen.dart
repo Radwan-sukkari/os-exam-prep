@@ -86,7 +86,7 @@ class _QuizScreenState extends State<QuizScreen> {
         _currentPage--;
       });
     } else {
-      showFlushBar(context, "هذا اول ");
+      showFlushBar(context, "هذا اول سؤال ");
     }
   }
 

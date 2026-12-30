@@ -46,7 +46,7 @@ class _AboutSubjectState extends State<AboutSubject>
   Widget build(BuildContext context) {
     return ScaleTransition(
       scale: _animation,
-      child: widget.child, // استخدم child بدلاً من widget مباشرة
+      child: widget.child,
     );
   }
 }
