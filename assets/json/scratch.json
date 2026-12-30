@@ -5425,7 +5425,7 @@
             {
               "answer_en": "I/O-bound, processor-bound",
               "answer_ar": "مرتبطة بالإدخال/الإخراج، مرتبطة بالمعالج",
-              "is_correct": true
+              "is_correct": false
             },
             {
               "answer_en": "both a and c",
