@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:hive_flutter/adapters.dart';
 import 'package:operating_systems/core/app/app_l10n.dart';
-import 'package:operating_systems/core/app/role_local_data_source.dart';
 import 'package:operating_systems/core/app/router.dart';
 import 'package:operating_systems/core/injection/injection.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_model.dart';
@@ -14,19 +13,31 @@ class OperatingSystemApp extends StatelessWidget {
   final appTheme = const AppTheme().light();
 
   @override
-  Widget build(BuildContext context) => ScreenUtilInit(
+  Widget build(BuildContext context) {
+    return ScreenUtilInit(
       designSize: const Size(375, 870),
       minTextAdapt: true,
       splitScreenMode: true,
-      child: MaterialApp.router(
-          routerConfig: router,
-          debugShowCheckedModeBanner: false,
-          theme: appTheme.copyWith(
-              textTheme: appTheme.textTheme.apply(fontFamily: "Cairo-Regular")),
-          builder: (context, child) => child!,
-          supportedLocales: AppLocalizations.supportedLocales,
-          locale: const Locale("ar"),
-          localizationsDelegates: AppLocalizations.localizationDelegates));
+      builder: (_, __) => MaterialApp.router(
+        routerConfig: router,
+        debugShowCheckedModeBanner: false,
+        theme: appTheme.copyWith(
+          textTheme: appTheme.textTheme.apply(
+            fontFamily: "Cairo-Regular",
+          ),
+        ),
+        builder: (context, child) {
+          return MediaQuery(
+            data: MediaQuery.of(context).copyWith(textScaler: TextScaler.noScaling),
+            child: child!,
+          );
+        },
+        supportedLocales: AppLocalizations.supportedLocales,
+        locale: const Locale("ar"),
+        localizationsDelegates: AppLocalizations.localizationDelegates,
+      ),
+    );
+  }
 
   static Future<void> hive() async {
     await Hive.initFlutter();
@@ -35,5 +46,4 @@ class OperatingSystemApp extends StatelessWidget {
     final questionBox = await Hive.openBox<Question>('favBox');
     registerHiveBox(questionBox);
   }
-
 }
