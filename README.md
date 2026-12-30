@@ -14,7 +14,7 @@
   &nbsp;
   <img src="docs/screens/home.webp" width="250" alt="Home page of the first course, in Arabic">
   &nbsp;
-  <img src="docs/screens/algorithm.webp" width="250" alt="Dekker's algorithm explained step by step">
+  <img src="docs/screens/algorithm.webp" width="250" alt="Dekker's algorithm, the way the app shows it">
 </p>
 
 ## What makes it special
