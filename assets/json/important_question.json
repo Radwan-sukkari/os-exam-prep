@@ -1,0 +1,11 @@
+{
+  "importantQuestion": [
+    {
+      "question": "ارسم دورة حياة الثريد",
+      "question_en":" Draw the life cycle of process with suspend and resume.",
+      "answer": "",
+      "image": "assets/images/20.jpg"
+    }
+
+  ]
+}
