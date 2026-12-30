@@ -3,7 +3,7 @@ import 'package:operating_systems/core/animations/colum_animations.dart';
 import 'package:operating_systems/core/app/app_app_bar.dart';
 import 'package:operating_systems/core/app/size.dart';
 import 'package:operating_systems/resources/resources.dart';
-import 'package:phosphor_flutter/phosphor_flutter.dart';
+import 'package:operating_systems/core/icons/app_icons.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 class AboutTheApp extends StatelessWidget {
@@ -56,7 +56,7 @@ class AboutTheApp extends StatelessWidget {
                         child: Transform.flip(
                           flipX: true,
                           child: Icon(
-                            PhosphorIcons.facebookLogo(),
+                            AppIcons.facebook,
                             color: Theme.of(context).primaryColor,
                             size: 45,
                           ),
@@ -71,7 +71,7 @@ class AboutTheApp extends StatelessWidget {
                               "https://www.instagram.com/radwan_sukkari?igsh=MWZ2M2VtajBwdzFkbw=="));
                         },
                         child: Icon(
-                          PhosphorIcons.instagramLogo(),
+                          AppIcons.instagram,
                           color: Theme.of(context).primaryColor,
                           size: 45,
                         ),
@@ -87,7 +87,7 @@ class AboutTheApp extends StatelessWidget {
                           child: Transform.flip(
                             flipX: true,
                             child: Icon(
-                              PhosphorIcons.telegramLogo(),
+                              AppIcons.telegram,
                               color: Theme.of(context).primaryColor,
                               size: 45,
                             ),
@@ -103,7 +103,7 @@ class AboutTheApp extends StatelessWidget {
                           child: Transform.flip(
                             flipX: true,
                             child: Icon(
-                              PhosphorIcons.linkedinLogo(),
+                              AppIcons.linkedin,
                               color: Theme.of(context).primaryColor,
                               size: 45,
                             ),

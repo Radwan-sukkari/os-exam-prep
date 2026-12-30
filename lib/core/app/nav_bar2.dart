@@ -1,14 +1,13 @@
 import 'package:crystal_navigation_bar/crystal_navigation_bar.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:iconly/iconly.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/pages/choose_quiz_type.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/pages/random_quiz.dart';
 import 'package:operating_systems/features/operating_system_1/study/presentation/pages/home_page.dart';
 import 'package:operating_systems/features/operating_system_1/study/presentation/pages/settings_screen/settings_screen.dart';
 import 'package:operating_systems/features/operating_system_2/quiz/presentation/pages/second_home_page_screen.dart';
 import 'package:operating_systems/features/operating_system_2/study/presentation/pages/choose_section_to_study2_screen.dart';
-import 'package:phosphor_flutter/phosphor_flutter.dart';
+import 'package:operating_systems/core/icons/app_icons.dart';
 
 enum _SelectedTab {
   homePage,
@@ -67,14 +66,14 @@ class _NavBar2State extends State<NavBar2> {
           onTap: _handleIndexChanged,
           items: [
             CrystalNavigationBarItem(
-              icon: IconlyBold.home,
-              unselectedIcon: IconlyLight.home,
+              icon: AppIcons.homeBold,
+              unselectedIcon: AppIcons.home,
               selectedColor: Theme.of(context).primaryColor,
               unselectedColor: Theme.of(context).primaryColor,
             ),
             CrystalNavigationBarItem(
-              icon: PhosphorIcons.books(PhosphorIconsStyle.bold),
-              unselectedIcon: PhosphorIcons.books(),
+              icon: AppIcons.booksBold,
+              unselectedIcon: AppIcons.books,
               selectedColor: Theme.of(context).primaryColor,
               unselectedColor: Theme.of(context).primaryColor,
             ),
@@ -85,13 +84,13 @@ class _NavBar2State extends State<NavBar2> {
               unselectedColor: Theme.of(context).primaryColor,
             ),
             CrystalNavigationBarItem(
-              icon: PhosphorIcons.exam(PhosphorIconsStyle.bold),
-              unselectedIcon: PhosphorIcons.exam(),
+              icon: AppIcons.examBold,
+              unselectedIcon: AppIcons.exam,
               selectedColor: Theme.of(context).primaryColor,
               unselectedColor: Theme.of(context).primaryColor,
             ),
             CrystalNavigationBarItem(
-              icon: IconlyBold.setting,
+              icon: AppIcons.settingBold,
               unselectedIcon: CupertinoIcons.gear,
               selectedColor: Theme.of(context).primaryColor,
               unselectedColor: Theme.of(context).primaryColor,

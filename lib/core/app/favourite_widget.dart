@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:operating_systems/core/app/flush_bar.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_model.dart';
-import 'package:phosphor_flutter/phosphor_flutter.dart';
+import 'package:operating_systems/core/icons/app_icons.dart';
 
 import '../../features/favourite/presentation/manager/favourite/favourite_bloc.dart';
 
@@ -40,7 +40,7 @@ class FavouriteWidget extends StatelessWidget {
               }
             },
             child: Icon(
-              PhosphorIcons.star(PhosphorIconsStyle.fill),
+              AppIcons.starFill,
               size: 40,
               color: isFavourite ? Colors.amber : Colors.grey,
             ),

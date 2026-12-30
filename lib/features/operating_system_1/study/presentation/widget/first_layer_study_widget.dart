@@ -9,7 +9,6 @@ import 'package:operating_systems/core/injection/injection.dart';
 import 'package:operating_systems/features/favourite/presentation/manager/favourite/favourite_bloc.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_model.dart';
 import 'package:operating_systems/features/operating_system_1/study/presentation/widget/answer_list_view_study_widget.dart';
-import 'package:phosphor_flutter/phosphor_flutter.dart';
 
 import 'question_osi_card_widget.dart';
 
