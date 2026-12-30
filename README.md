@@ -57,4 +57,4 @@ It needs no server and no keys. Every push is analyzed and tested on Flutter 3.4
 
 ---
 
-© Radwan Sukkari
+<sub>The code is © Radwan Sukkari. The questions and figures belong to their sources, which the app credits.</sub>
