@@ -5,7 +5,7 @@ class AboutSubject extends StatefulWidget {
   const AboutSubject({super.key, required this.child});
 
   @override
-  _AboutSubjectState createState() => _AboutSubjectState();
+  State<AboutSubject> createState() => _AboutSubjectState();
 }
 
 class _AboutSubjectState extends State<AboutSubject>

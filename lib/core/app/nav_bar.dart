@@ -48,8 +48,6 @@ class _NavBarState extends State<NavBar> {
         return ChooseQuizTypeScreen(subjectType: '1',);
       case _SelectedTab.setting:
         return SettingsScreen(subjectType: '1',);
-      default:
-        return HomePageScreen();
     }
   }
 

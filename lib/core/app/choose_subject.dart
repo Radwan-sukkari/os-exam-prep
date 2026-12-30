@@ -18,6 +18,7 @@ class ChooseSubjectScreen extends StatelessWidget {
     const storage = FlutterSecureStorage();
 
     await storage.write(key: "role", value: role);
+    if (!context.mounted) return;
     context.goNamed(route);
   }
 

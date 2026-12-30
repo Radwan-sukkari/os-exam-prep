@@ -42,6 +42,8 @@ class _SplashScreenState extends State<SplashScreen> {
       debugPrint("Failed to read secure storage: $e");
     }
 
+    if (!mounted) return;
+
     if (role == "1") {
       context.goNamed(NavBar.name);
     } else if (role == "2") {

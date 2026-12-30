@@ -6,7 +6,7 @@ import 'package:operating_systems/core/app/size.dart';
 import 'package:operating_systems/core/injection/injection.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/manager/answer_selected_bloc.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/manager/identification_bloc.dart';
-import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/Identification_quiz_card.dart';
+import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/identification_quiz_card.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/previous_and_next_question.dart';
 import 'package:operating_systems/features/operating_system_1/study/data/model/system_1_definitions_model.dart';
 import 'package:operating_systems/features/operating_system_1/study/presentation/pages/study_section/definitions/definition_card2.dart';

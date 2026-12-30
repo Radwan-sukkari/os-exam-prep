@@ -3,8 +3,8 @@ import 'package:operating_systems/core/animations/colum_animations.dart';
 import 'package:operating_systems/core/app/app_app_bar.dart';
 import 'package:operating_systems/core/app/size.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/choose_definition_random_question_number_dialog.dart';
-import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/choose_random_question_number-dialoge.dart';
-import 'package:operating_systems/features/operating_system_2/quiz/presentation/widgets/Choose_random_question2_number_dialog.dart';
+import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/choose_random_question_number_dialog.dart';
+import 'package:operating_systems/features/operating_system_2/quiz/presentation/widgets/choose_random_question2_number_dialog.dart';
 import 'package:operating_systems/features/operating_system_2/quiz/presentation/widgets/choose_definitions_2_random_question_number_dailog.dart';
 import 'package:operating_systems/resources/resources.dart';
 

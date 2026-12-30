@@ -3,7 +3,6 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/pages/choose_quiz_type.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/pages/random_quiz.dart';
-import 'package:operating_systems/features/operating_system_1/study/presentation/pages/home_page.dart';
 import 'package:operating_systems/features/operating_system_1/study/presentation/pages/settings_screen/settings_screen.dart';
 import 'package:operating_systems/features/operating_system_2/quiz/presentation/pages/second_home_page_screen.dart';
 import 'package:operating_systems/features/operating_system_2/study/presentation/pages/choose_section_to_study2_screen.dart';
@@ -48,8 +47,6 @@ class _NavBar2State extends State<NavBar2> {
         return ChooseQuizTypeScreen(subjectType: '2',);
       case _SelectedTab.setting:
         return SettingsScreen(subjectType: '2',);
-      default:
-        return HomePageScreen();
     }
   }
 

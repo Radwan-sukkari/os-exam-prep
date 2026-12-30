@@ -111,15 +111,10 @@ class _QuizScreenState extends State<QuizScreen> {
               });
               final currentQuestion = widget.questions[_currentPage];
               inCorrectAnswerList.add(currentQuestion);
-              for (int i = 0; i < inCorrectAnswerList.length; i++) {
-              }
-
-              // context.read<ShowIncorrectAnswerBloc>().add(
-              //       AddIncorrectAnswerEvent(incorrectQuestion: currentQuestion),
-              //     );
             }
             if (_currentPage == widget.questions.length - 1) {
               Future.delayed(const Duration(milliseconds: 500), () {
+                if (!context.mounted) return;
                 context.pushReplacementNamed(
                   ResultPage.name,
                   extra: {

@@ -6,7 +6,7 @@ import 'package:operating_systems/features/operating_system_1/study/presentation
 import 'package:operating_systems/features/operating_system_1/study/presentation/widget/home_page_row_widget.dart';
 import 'package:operating_systems/features/operating_system_2/quiz/presentation/pages/osi2_chapter_grid_screen.dart';
 import 'package:operating_systems/features/operating_system_2/quiz/presentation/pages/true_false2_chapter_grid_screen.dart';
-import 'package:operating_systems/features/operating_system_2/quiz/presentation/widgets/Choose_random_question2_number_dialog.dart';
+import 'package:operating_systems/features/operating_system_2/quiz/presentation/widgets/choose_random_question2_number_dialog.dart';
 
 class SecondHomePageScreen extends StatelessWidget {
   static const String name = 'second_home_page_screen';

@@ -187,11 +187,11 @@ final GoRouter router = GoRouter(initialLocation: SplashScreen.path, routes: [
       path: ComparisonsScreen.path,
       name: ComparisonsScreen.name,
       builder: (context, state) {
-        final Comparisons = state.extra as List<Comparison>;
+        final comparisons = state.extra as List<Comparison>;
         final String title = state.uri.queryParameters['title']!;
 
         return ComparisonsScreen(
-          comparisons: Comparisons,
+          comparisons: comparisons,
           title: title,
         );
       }),
