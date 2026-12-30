@@ -20,7 +20,7 @@ class QuizFeatureState {
     BlocStateData<DefinitionsRandomQuizModel>? definitionsRandomQuizState,
   }) =>
       QuizFeatureState(
-          osiQuizState: quizState ?? this.osiQuizState,
+          osiQuizState: quizState ?? osiQuizState,
           trueFalseQuizState: trueFalseQuizState ?? this.trueFalseQuizState,
           randomQuizState: randomQuizState ?? this.randomQuizState,
           definitionsRandomQuizState:

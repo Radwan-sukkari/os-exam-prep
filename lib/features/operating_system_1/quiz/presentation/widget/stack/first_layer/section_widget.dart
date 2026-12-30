@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:marquee/marquee.dart';
 import 'package:operating_systems/core/app/size.dart';
-import 'package:operating_systems/resources/resources.dart';
-import 'dart:math' as math;
 
 class SectionWidget extends StatelessWidget {
   final Widget widget;

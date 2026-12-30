@@ -1,4 +1,4 @@
-import 'package:bloc/bloc.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 import 'package:operating_systems/features/operating_system_1/study/data/model/system_1_definitions_model.dart';
 import 'package:operating_systems/features/operating_system_2/study/domain/use_cases/identification_use_case.dart';

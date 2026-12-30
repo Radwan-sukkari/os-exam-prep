@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:operating_systems/core/app/size.dart';
-import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/stack/third_layer.dart';
-import 'package:operating_systems/features/operating_system_1/study/presentation/pages/study_section/definitions/first_layer.dart';
 import 'package:operating_systems/resources/resources.dart';
 import 'dart:math' as math;
 

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 class AboutSubject extends StatefulWidget {
   final Widget child;
-  const AboutSubject({Key? key, required this.child}) : super(key: key);
+  const AboutSubject({super.key, required this.child});
 
   @override
   _AboutSubjectState createState() => _AboutSubjectState();
@@ -58,11 +58,11 @@ class SmallButton extends StatelessWidget {
   final VoidCallback onPressed;
 
   const SmallButton({
-    Key? key,
+    super.key,
     required this.text,
     required this.size,
     required this.onPressed,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

@@ -4,7 +4,6 @@ import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
 import 'package:go_router/go_router.dart';
 import 'package:operating_systems/core/app/app_app_bar.dart';
 import 'package:operating_systems/core/app/buttons.dart';
-import 'package:operating_systems/core/app/nav_bar.dart';
 import 'package:operating_systems/core/app/size.dart';
 import 'package:operating_systems/core/bloc/app_state_bloc.dart';
 import 'package:operating_systems/core/bloc/bloc_state_data_builder.dart';

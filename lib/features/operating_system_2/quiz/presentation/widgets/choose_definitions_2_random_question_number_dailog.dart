@@ -1,4 +1,3 @@
-import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -8,9 +7,6 @@ import 'package:operating_systems/core/bloc/app_state_bloc.dart';
 import 'package:operating_systems/core/bloc/bloc_state_data_builder.dart';
 import 'package:operating_systems/core/injection/injection.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/definitions_random_quiz_model.dart';
-import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_model.dart';
-import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_random_model.dart';
-import 'package:operating_systems/features/operating_system_1/quiz/presentation/pages/quiz_screen.dart';
 import 'package:operating_systems/features/operating_system_1/study/data/model/system_1_definitions_model.dart';
 import 'package:operating_systems/features/operating_system_2/quiz/presentation/manager/quiz_2/quiz_operating_system2_bloc.dart';
 
@@ -34,7 +30,7 @@ class ChooseDefinitions2RandomQuestionNumberDialog extends StatelessWidget {
           return BlocStateDataBuilder(
             data: state,
             onSuccess: (state) => AlertDialog(
-              backgroundColor: Colors.white.withOpacity(0.92),
+              backgroundColor: Colors.white.withValues(alpha: 0.92),
               title: Column(
                 children: [
                   Image.asset(Images.boy13),

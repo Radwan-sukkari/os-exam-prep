@@ -22,7 +22,6 @@ class NetworkRepository {
         }
         return Right(remoteData);
       } catch (e) {
-        print(e);
         return Left(ServerFailure());
       }
     } else {

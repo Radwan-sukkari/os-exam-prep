@@ -5,7 +5,6 @@ import 'package:injectable/injectable.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/definitions_random_quiz_model.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_model.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_random_model.dart';
-import 'package:operating_systems/features/operating_system_1/study/data/model/system_1_definitions_model.dart';
 import 'package:operating_systems/generated/assets.dart';
 
 @injectable

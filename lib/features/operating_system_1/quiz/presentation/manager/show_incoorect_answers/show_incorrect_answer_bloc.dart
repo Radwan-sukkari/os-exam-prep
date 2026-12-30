@@ -1,4 +1,4 @@
-import 'package:bloc/bloc.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_model.dart';
 part 'show_incorrect_answer_event.dart';
@@ -14,16 +14,12 @@ class ShowIncorrectAnswerBloc extends Bloc<ShowIncorrectAnswerEvent, ShowIncorre
       AddIncorrectAnswerEvent event,
       Emitter<ShowIncorrectAnswerState> emit,
       ) {
-    print('AddIncorrectAnswerEvent received for question: ${event.incorrectQuestion.description}');
 
     if (!state.incorrectQuestions.contains(event.incorrectQuestion)) {
-      print('Question not in list, adding new question');
       final updatedList = List<Question>.from(state.incorrectQuestions)
         ..add(event.incorrectQuestion);
       emit(state.copyWith(incorrectQuestions: updatedList));
-      print('New incorrect questions count: ${updatedList.length}');
     } else {
-      print('Question already exists in incorrect questions list');
     }
   }
 
@@ -31,8 +27,6 @@ class ShowIncorrectAnswerBloc extends Bloc<ShowIncorrectAnswerEvent, ShowIncorre
       GetIncorrectAnswerEvent event,
       Emitter<ShowIncorrectAnswerState> emit,
       ) {
-    print('GetIncorrectAnswerEvent received');
-    print('Current incorrect questions count: ${state.incorrectQuestions.length}');
     emit(state);
   }
 

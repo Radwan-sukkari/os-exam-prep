@@ -17,7 +17,7 @@ final String chapter;
           Container(
             width: width(160),
             decoration: BoxDecoration(
-                color: Colors.white.withOpacity(0.5),
+                color: Colors.white.withValues(alpha: 0.5),
                 borderRadius: BorderRadius.circular(5),
                 border: Border.all(color: Color(0xff205781))),
             child: Center(
@@ -33,7 +33,7 @@ final String chapter;
                           ),
                     ),
                     Text(
-                      "$chapter",
+                      chapter,
                       textDirection: TextDirection.ltr,
                       style: Theme.of(context).textTheme.titleMedium!.copyWith(
                             color: Theme.of(context).shadowColor,

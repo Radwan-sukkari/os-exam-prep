@@ -25,7 +25,7 @@ class AppAppBar extends StatelessWidget implements PreferredSizeWidget {
     return AppBar(
       elevation: 2,
       automaticallyImplyLeading: false, // Prevent default back button
-      shadowColor: Theme.of(context).primaryColor.withOpacity(0.25),
+      shadowColor: Theme.of(context).primaryColor.withValues(alpha: 0.25),
       title: Text(
         title,
         style: Theme.of(context).textTheme.headlineMedium!.copyWith(

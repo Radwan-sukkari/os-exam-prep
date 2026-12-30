@@ -13,7 +13,6 @@ import 'package:operating_systems/features/operating_system_1/quiz/presentation/
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/stack/second_layer.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/stack/third_layer.dart';
 
-import '../manager/show_incoorect_answers/show_incorrect_answer_bloc.dart';
 
 class QuizScreen extends StatefulWidget {
   static const String name = 'quiz_screen';
@@ -113,8 +112,6 @@ class _QuizScreenState extends State<QuizScreen> {
               final currentQuestion = widget.questions[_currentPage];
               inCorrectAnswerList.add(currentQuestion);
               for (int i = 0; i < inCorrectAnswerList.length; i++) {
-                print(
-                    "${inCorrectAnswerList[i].id}+${inCorrectAnswerList[i].questionAr}");
               }
 
               // context.read<ShowIncorrectAnswerBloc>().add(

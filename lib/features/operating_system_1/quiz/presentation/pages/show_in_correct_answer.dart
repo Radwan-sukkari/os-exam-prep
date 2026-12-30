@@ -1,11 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_model.dart';
 import 'package:operating_systems/features/operating_system_1/study/presentation/widget/osi_card.dart';
 
 import '../../../../../core/app/app_app_bar.dart';
-import '../../../../../core/injection/injection.dart';
-import '../manager/show_incoorect_answers/show_incorrect_answer_bloc.dart';
 
 class IncorrectAnswersScreen extends StatelessWidget {
   static const String name = 'show_in_correct_answer_screen';

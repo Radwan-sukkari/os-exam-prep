@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:operating_systems/core/app/app_app_bar.dart';
 import 'package:operating_systems/core/app/size.dart';
-import 'package:operating_systems/features/operating_system_1/quiz/presentation/widget/stack/third_layer.dart';
 import 'package:operating_systems/features/operating_system_1/study/data/model/system_1_definitions_model.dart';
 import 'package:operating_systems/features/operating_system_1/study/presentation/pages/study_section/definitions/definition_card.dart';
 
@@ -19,7 +18,7 @@ class DefinitionsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppAppBar(
-        title: index == 0 ? "اسئلة الدورات" : " المحاضرة  ${index}",
+        title: index == 0 ? "اسئلة الدورات" : " المحاضرة  $index",
         isBack: true,
       ),
       backgroundColor: Theme.of(context).colorScheme.surfaceTint,

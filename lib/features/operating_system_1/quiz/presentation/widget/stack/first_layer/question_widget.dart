@@ -16,7 +16,7 @@ class QuestionWidget extends StatelessWidget {
       decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(8),
           border: Border.all(
-              color: Color(0xff205781).withOpacity(0.9), width: 1.5)),
+              color: Color(0xff205781).withValues(alpha: 0.9), width: 1.5)),
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 15),
         child: Text(

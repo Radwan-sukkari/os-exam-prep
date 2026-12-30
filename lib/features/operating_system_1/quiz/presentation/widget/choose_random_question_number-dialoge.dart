@@ -1,4 +1,3 @@
-import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -30,7 +29,7 @@ class ChooseRandomQuestionNumberDialog extends StatelessWidget {
           return BlocStateDataBuilder(
             data: state,
             onSuccess: (state) => AlertDialog(
-              backgroundColor: Colors.white.withOpacity(0.92),
+              backgroundColor: Colors.white.withValues(alpha: 0.92),
               title: Column(
                 children: [
                   Image.asset(Images.boy13),

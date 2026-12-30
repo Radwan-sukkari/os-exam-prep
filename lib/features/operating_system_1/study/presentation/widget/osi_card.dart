@@ -5,7 +5,6 @@ import 'package:operating_systems/core/injection/injection.dart';
 import 'package:operating_systems/features/favourite/presentation/manager/favourite/favourite_bloc.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_model.dart';
 import 'package:operating_systems/features/operating_system_1/study/presentation/widget/first_layer_study_widget.dart';
-import 'package:operating_systems/resources/resources.dart';
 
 import 'second_layer_study_widget.dart';
 import 'third_layer_study_widget.dart';

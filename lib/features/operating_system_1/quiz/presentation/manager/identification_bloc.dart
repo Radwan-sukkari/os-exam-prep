@@ -25,5 +25,5 @@ class ShowAnswerState {
 }
 
 class ShowAnswerInitial extends ShowAnswerState {
-  ShowAnswerInitial(bool isShowAnswer) : super(isShowAnswer);
+  ShowAnswerInitial(super.isShowAnswer);
 }

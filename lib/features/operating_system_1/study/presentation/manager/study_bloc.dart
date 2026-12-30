@@ -1,4 +1,4 @@
-import 'package:bloc/bloc.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 import 'package:operating_systems/core/bloc/app_state_bloc.dart';
 import 'package:operating_systems/features/operating_system_1/study/data/model/algorithms_model.dart';

@@ -1,4 +1,4 @@
-import 'package:bloc/bloc.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 import 'package:operating_systems/core/bloc/app_state_bloc.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/definitions_random_quiz_model.dart';
@@ -8,7 +8,6 @@ import 'package:operating_systems/features/operating_system_1/quiz/domain/use_ca
 import 'package:operating_systems/features/operating_system_1/quiz/domain/use_case/osi_quiz_use_case.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/domain/use_case/random_quiz_use_case.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/domain/use_case/true_false_quiz_use_case.dart';
-import 'package:operating_systems/features/operating_system_1/study/data/model/system_1_definitions_model.dart';
 
 part 'quiz_feature_event.dart';
 

@@ -25,7 +25,7 @@ class SecondLayer extends StatelessWidget {
             height: height(62),
             width: width(160),
             decoration: BoxDecoration(
-                color: Colors.white.withOpacity(0.5),
+                color: Colors.white.withValues(alpha: 0.5),
                 borderRadius: BorderRadius.circular(5),
                 border: Border.all(color: Color(0xff205781))),
             child: Column(

@@ -1,6 +1,3 @@
-import 'dart:convert';
-
-import 'package:crypto/crypto.dart';
 import 'package:dartz/dartz.dart';
 import 'package:hive/hive.dart';
 import 'package:injectable/injectable.dart';
@@ -28,17 +25,11 @@ class FavoriteLocalDataSourceImpl implements FavoriteLocalDataSource {
   @override
   Future<Unit> removeFromFavorite(int id) async {
     await box.delete(id);
-    print("removed");
     return unit;
   }
 
   @override
   Future<List<Question>> getFavorites() async {
     return box.values.toList();
-  }
-
-
-  String generateSafeKey(String input) {
-    return sha256.convert(utf8.encode(input)).toString();
   }
 }

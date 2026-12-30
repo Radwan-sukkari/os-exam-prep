@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:operating_systems/core/app/size.dart';
 import 'package:operating_systems/features/operating_system_1/quiz/data/model/quiz_model.dart';
 import 'package:operating_systems/features/operating_system_1/study/presentation/widget/answer_card_study_widget.dart';
 
