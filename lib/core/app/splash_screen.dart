@@ -32,7 +32,15 @@ class _SplashScreenState extends State<SplashScreen> {
   Future<void> _navigateBasedOnRole() async {
     await Future.delayed(const Duration(milliseconds: 3800));
 
-    String? role = await storage.read(key: "role");
+    String? role;
+
+    try {
+      role = await storage.read(key: "role");
+    } catch (e) {
+      // Reading can fail after a reinstall, when the key is gone. Start clean.
+      await storage.deleteAll();
+      debugPrint("Failed to read secure storage: $e");
+    }
 
     if (role == "1") {
       context.goNamed(NavBar.name);
