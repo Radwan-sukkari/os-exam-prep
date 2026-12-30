@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../../../../core/bloc/app_state_bloc.dart';
+import 'app_state_bloc.dart';
 
 class BlocStateDataBuilder<T> extends StatelessWidget {
   const BlocStateDataBuilder(
