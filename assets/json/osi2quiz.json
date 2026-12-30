@@ -44,7 +44,7 @@
             {
               "answer_en": "decreased, decreased, decreased",
               "answer_ar": "انخفضت، انخفضت، انخفضت",
-              "is_correct": true
+              "is_correct": false
             },
             {
               "answer_en": "increased, decreased exponentially, decreased exponentially",
@@ -59,7 +59,7 @@
             {
               "answer_en": "none of the above",
               "answer_ar": "لا شيء مما سبق",
-              "is_correct": false
+              "is_correct": true
             }
           ]
         },
@@ -73,7 +73,7 @@
             {
               "answer_en": "Seek time",
               "answer_ar": "وقت البحث",
-              "is_correct": false
+              "is_correct": true
             },
             {
               "answer_en": "Transmission time",
@@ -88,7 +88,7 @@
             {
               "answer_en": "none of the above",
               "answer_ar": "لا شيء مما سبق",
-              "is_correct": true
+              "is_correct": false
             }
           ]
         },
@@ -479,7 +479,7 @@
             {
               "answer_en": "much smaller than",
               "answer_ar": "أصغر بكثير من",
-              "is_correct": true
+              "is_correct": false
             },
             {
               "answer_en": "greater than",
@@ -494,7 +494,7 @@
             {
               "answer_en": "the same order of magnitude as",
               "answer_ar": "بنفس ترتيب الحجم مثل",
-              "is_correct": false
+              "is_correct": true
             }
           ]
         },
@@ -595,7 +595,7 @@
             {
               "answer_en": "by using alternate sectors dispersed throughout the disk to improve reliability",
               "answer_ar": "باستخدام قطاعات بديلة منتشرة في جميع أنحاء القرص لتحسين الموثوقية",
-              "is_correct": false
+              "is_correct": true
             },
             {
               "answer_en": "because little effort has been made to increase disk rotational speeds",
@@ -605,7 +605,7 @@
             {
               "answer_en": "reordering disk requests",
               "answer_ar": "إعادة ترتيب طلبات الأقراص",
-              "is_correct": true
+              "is_correct": false
             },
             {
               "answer_en": "all of the above",
@@ -2689,8 +2689,8 @@
       "questions": [
         {
           "id": 327,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "__________ is an example of responsibility for an operating system in a multiprocessing system that does not exist in a uniprocessor system.",
           "question_ar": "__________ هو مثال على مسؤولية نظام التشغيل في نظام متعدد المعالجات غير موجود في نظام أحادي المعالج.",
           "answers": [
@@ -2718,8 +2718,8 @@
         },
         {
           "id": 328,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A __________ is an example of a SIMD processor?",
           "question_ar": "__________ هو مثال على معالج SIMD؟",
           "answers": [
@@ -2747,8 +2747,8 @@
         },
         {
           "id": 329,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "__________ is not an example of a technique for adding parallelism into a SISD computer?",
           "question_ar": "__________ ليس مثالًا على تقنية لإضافة التوازي في حاسوب SISD؟",
           "answers": [
@@ -2776,8 +2776,8 @@
         },
         {
           "id": 330,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "The __________ is a measure of the performance of an interconnection scheme.",
           "question_ar": "__________ هو مقياس لأداء نظام الربط.",
           "answers": [
@@ -2805,8 +2805,8 @@
         },
         {
           "id": 331,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "For a system with 16 nodes, which of the following interconnection schemes would have the smallest network diameter?",
           "question_ar": "بالنسبة لنظام يحتوي على 16 عقدة، أي من أنظمة الربط التالية سيكون له أصغر قطر شبكة؟",
           "answers": [
@@ -2834,8 +2834,8 @@
         },
         {
           "id": 332,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Which of the following statements is a characteristic of a tightly coupled system?",
           "question_ar": "أي من العبارات التالية يمثل خاصية لنظام مترابط بإحكام؟",
           "answers": [
@@ -2863,8 +2863,8 @@
         },
         {
           "id": 333,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A loosely coupled system is __________ than a tightly coupled system.",
           "question_ar": "النظام المترابط بشكل فضفاض هو __________ من النظام المترابط بإحكام.",
           "answers": [
@@ -2892,8 +2892,8 @@
         },
         {
           "id": 334,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "In which type of environment is a master/slave multiprocessor organization most appropriate?",
           "question_ar": "في أي نوع من البيئات يكون تنظيم المعالجات المتعددة الرئيسي/التابع أكثر ملاءمة؟",
           "answers": [
@@ -2921,8 +2921,8 @@
         },
         {
           "id": 335,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Master/slave multiprocessor organizations __________.",
           "question_ar": "تنظيمات المعالجات المتعددة الرئيسي/التابع __________.",
           "answers": [
@@ -2934,12 +2934,12 @@
             {
               "answer_en": "exhibit high scalability, where adding a processor increases the system throughput by the new processor’s rated capacity.",
               "answer_ar": "تظهر قابلية عالية للتوسع، حيث أن إضافة معالج يزيد من إنتاجية النظام بقدرة المعالج الجديد.",
-              "is_correct": false
+              "is_correct": true
             },
             {
               "answer_en": "exploit hardware asymmetry (e.g., if one processor is more powerful than other processors) and known parallelism in computationally-intensive tasks.",
               "answer_ar": "تستغل عدم التماثل في الأجهزة (مثلًا، إذا كان معالج واحد أقوى من المعالجات الأخرى) والتوازي المعروف في المهام المكثفة حسابيًا.",
-              "is_correct": true
+              "is_correct": false
             },
             {
               "answer_en": "enable many processors to execute the operating system, reducing the likelihood that contention will build up for operating system resources.",
@@ -2950,8 +2950,8 @@
         },
         {
           "id": 336,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A separate kernels multiprocessor organization does not __________.",
           "question_ar": "تنظيم المعالجات المتعددة بنواة منفصلة لا __________.",
           "answers": [
@@ -2979,8 +2979,8 @@
         },
         {
           "id": 337,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A separate kernels multiprocessor organization is more appropriate for __________.",
           "question_ar": "تنظيم المعالجات المتعددة بنواة منفصلة أكثر ملاءمة لـ __________.",
           "answers": [
@@ -3008,8 +3008,8 @@
         },
         {
           "id": 338,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "__________ is the most fault-tolerant type of multiprocessor organization.",
           "question_ar": "__________ هو أكثر أنواع تنظيم المعالجات المتعددة تحملاً للأعطال.",
           "answers": [
@@ -3037,8 +3037,8 @@
         },
         {
           "id": 339,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A symmetrical multiprocessor organization must _______, unlike master/slave and separate kernels organizations.",
           "question_ar": "تنظيم المعالجات المتعددة المتماثل يجب _______، على عكس تنظيمات الرئيسي/التابع والنواة المنفصلة.",
           "answers": [
@@ -3066,8 +3066,8 @@
         },
         {
           "id": 340,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "In a UMA multiprocessor, __________.",
           "question_ar": "في نظام المعالجات المتعددة UMA، __________.",
           "answers": [
@@ -3095,8 +3095,8 @@
         },
         {
           "id": 341,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "In an SMP system, __________ is shared between all processors.",
           "question_ar": "في نظام SMP، __________ يتم مشاركته بين جميع المعالجات.",
           "answers": [
@@ -3124,8 +3124,8 @@
         },
         {
           "id": 342,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A NUMA system is more suitable for __________.",
           "question_ar": "نظام NUMA أكثر ملاءمة لـ __________.",
           "answers": [
@@ -3153,8 +3153,8 @@
         },
         {
           "id": 343,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Why is the NUMA design more scalable than the UMA design?",
           "question_ar": "لماذا تصميم NUMA أكثر قابلية للتوسع من تصميم UMA؟",
           "answers": [
@@ -3182,8 +3182,8 @@
         },
         {
           "id": 344,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Which of the following statements does not describe a benefit of the COMA design?",
           "question_ar": "أي من العبارات التالية لا تصف فائدة تصميم COMA؟",
           "answers": [
@@ -3211,8 +3211,8 @@
         },
         {
           "id": 345,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Attraction memory is __________.",
           "question_ar": "ذاكرة الجذب هي __________.",
           "answers": [
@@ -3240,8 +3240,8 @@
         },
         {
           "id": 346,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Nodes in a NORMA multiprocessor communicate through __________.",
           "question_ar": "العقد في نظام المعالجات المتعددة NORMA تتواصل من خلال __________.",
           "answers": [
@@ -3269,8 +3269,8 @@
         },
         {
           "id": 347,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A __________ is an example of a NORMA system.",
           "question_ar": "__________ هو مثال على نظام NORMA.",
           "answers": [
@@ -3298,8 +3298,8 @@
         },
         {
           "id": 348,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A system exhibits __________ if the value obtained from reading a memory address is always the value that was most recently written to that address.",
           "question_ar": "يظهر النظام __________ إذا كانت القيمة التي تم الحصول عليها من قراءة عنوان ذاكرة هي دائمًا القيمة التي تم كتابتها مؤخرًا إلى ذلك العنوان.",
           "answers": [
@@ -3327,8 +3327,8 @@
         },
         {
           "id": 349,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "How is bus snooping implemented to ensure cache coherence?",
           "question_ar": "كيف يتم تنفيذ التنصت على الناقل لضمان تماسك الذاكرة المؤقتة؟",
           "answers": [
@@ -3356,8 +3356,8 @@
         },
         {
           "id": 350,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "How is the CC-NUMA home-based cache coherency protocol implemented when a cache miss occurs on a read?",
           "question_ar": "كيف يتم تنفيذ بروتوكول تماسك الذاكرة المؤقتة CC-NUMA القائم على المنزل عندما يحدث فقدان في الذاكرة المؤقتة أثناء القراءة؟",
           "answers": [
@@ -3385,8 +3385,8 @@
         },
         {
           "id": 351,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A page that is __________ is a good candidate for page migration.",
           "question_ar": "الصفحة التي __________ هي مرشح جيد لهجرة الصفحات.",
           "answers": [
@@ -3414,8 +3414,8 @@
         },
         {
           "id": 352,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "How might page migration and page replication actually reduce system performance?",
           "question_ar": "كيف يمكن أن تقلل هجرة الصفحات ونسخ الصفحات من أداء النظام؟",
           "answers": [
@@ -3443,8 +3443,8 @@
         },
         {
           "id": 353,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "In the __________ memory coherence protocol, a write causes all nodes except the writing node to remove their copy of the modified page.",
           "question_ar": "في بروتوكول تماسك الذاكرة __________، تتسبب الكتابة في إزالة جميع العقد باستثناء العقدة التي تكتب نسختها من الصفحة المعدلة.",
           "answers": [
@@ -3472,8 +3472,8 @@
         },
         {
           "id": 354,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "In the __________ implementation of a memory coherence protocol, all shared page updates that occur between an acquire operation and a release operation are batched as one update message after the release operation completes.",
           "question_ar": "في تنفيذ __________ لبروتوكول تماسك الذاكرة، يتم تجميع جميع تحديثات الصفحات المشتركة التي تحدث بين عملية الاستحواذ وعملية الإصدار كرسالة تحديث واحدة بعد اكتمال عملية الإصدار.",
           "answers": [
@@ -3501,8 +3501,8 @@
         },
         {
           "id": 355,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Processor affinity is the __________.",
           "question_ar": "تقارب المعالج هو __________.",
           "answers": [
@@ -3530,8 +3530,8 @@
         },
         {
           "id": 356,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "__________ process scheduling attempts to exploit parallelism inherent in groups of related processes.",
           "question_ar": "__________ جدولة العمليات تحاول استغلال التوازي الكامن في مجموعات العمليات ذات الصلة.",
           "answers": [
@@ -3559,8 +3559,8 @@
         },
         {
           "id": 357,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Which of the following job-blind process scheduling algorithms attempt to exploit processor affinity?",
           "question_ar": "أي من خوارزميات جدولة العمليات العمياء التالية تحاول استغلال تقارب المعالج؟",
           "answers": [
@@ -3588,8 +3588,8 @@
         },
         {
           "id": 358,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Which job-blind process scheduling algorithm is least likely to indefinitely postpone a process?",
           "question_ar": "أي خوارزمية جدولة عمليات عمياء هي الأقل احتمالية لتأجيل عملية إلى أجل غير مسمى؟",
           "answers": [
@@ -3617,8 +3617,8 @@
         },
         {
           "id": 359,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "Consider a system containing 18 processors and three jobs: Job A contains 11 runnable processes, job B contains eight runnable processes and job C contains four runnable processes. The system contains 18 processors. If the system uses dynamic partitioning scheduling, how are processors allocated to jobs?",
           "question_ar": "فكر في نظام يحتوي على 18 معالجًا وثلاثة وظائف: الوظيفة A تحتوي على 11 عملية قابلة للتنفيذ، الوظيفة B تحتوي على ثماني عمليات قابلة للتنفيذ، والوظيفة C تحتوي على أربع عمليات قابلة للتنفيذ. يحتوي النظام على 18 معالجًا. إذا كان النظام يستخدم جدولة التقسيم الديناميكي، كيف يتم تخصيص المعالجات للوظائف؟",
           "answers": [
@@ -3646,8 +3646,8 @@
         },
         {
           "id": 360,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "The undivided coscheduling algorithm does not __________.",
           "question_ar": "خوارزمية التنسيق المشترك غير المقسمة لا __________.",
           "answers": [
@@ -3675,8 +3675,8 @@
         },
         {
           "id": 360,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A system might decide to migrate a process __________",
           "question_ar": "قد يقرر النظام نقل عملية __________",
           "answers": [
@@ -3704,8 +3704,8 @@
         },
         {
           "id": 361,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "__________ are not migrated with a process as part of its process state.",
           "question_ar": "__________ لا يتم نقلها مع العملية كجزء من حالة العملية.",
           "answers": [
@@ -3733,8 +3733,8 @@
         },
         {
           "id": 362,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "How does a system typically handle messages sent to a migrating process?",
           "question_ar": "كيف يتعامل النظام عادةً مع الرسائل المرسلة إلى عملية مهاجرة؟",
           "answers": [
@@ -3762,8 +3762,8 @@
         },
         {
           "id": 363,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A migrated process's reliance on its previous node is called __________.",
           "question_ar": "اعتماد العملية المهاجرة على عقدتها السابقة يسمى __________.",
           "answers": [
@@ -3791,8 +3791,8 @@
         },
         {
           "id": 364,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "__________ is not a desirable characteristic of a successful migration strategy.",
           "question_ar": "__________ ليست خاصية مرغوبة لاستراتيجية هجرة ناجحة.",
           "answers": [
@@ -3820,8 +3820,8 @@
         },
         {
           "id": 365,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "In __________, the sender begins transferring dirty pages before the original process is suspended, then migrates the process when the number of dirty page remaining at the sending node reaches a lower threshold.",
           "question_ar": "في __________، يبدأ المرسل بنقل الصفحات المتسخة قبل تعليق العملية الأصلية، ثم يقوم بنقل العملية عندما يصل عدد الصفحات المتسخة المتبقية في العقدة المرسلة إلى حد أدنى.",
           "answers": [
@@ -3849,8 +3849,8 @@
         },
         {
           "id": 366,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "An advantage of eager migration over dirty eager migration is __________.",
           "question_ar": "ميزة الهجرة المتعجلة على الهجرة المتسخة المتعجلة هي __________.",
           "answers": [
@@ -3878,8 +3878,8 @@
         },
         {
           "id": 367,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "In which type of environment would static load balancing be most appropriate?",
           "question_ar": "في أي نوع من البيئات يكون موازنة الحمل الثابت أكثر ملاءمة؟",
           "answers": [
@@ -3907,8 +3907,8 @@
         },
         {
           "id": 368,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "__________ is a goal of static load balancing algorithms.",
           "question_ar": "__________ هو هدف خوارزميات موازنة الحمل الثابت.",
           "answers": [
@@ -3936,8 +3936,8 @@
         },
         {
           "id": 369,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "In which environments does a symmetric load balancing policy perform well?",
           "question_ar": "في أي البيئات تعمل سياسة موازنة الحمل المتماثلة بشكل جيد؟",
           "answers": [
@@ -3965,8 +3965,8 @@
         },
         {
           "id": 370,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "In the _______ load balancing algorithm, processors classify their loads as low, normal or high, send this information to other processors and use a receiver-initiated policy based on these classifications to migrate processes.",
           "question_ar": "في خوارزمية موازنة الحمل _______، تصنف المعالجات أحمالها على أنها منخفضة أو عادية أو عالية، ترسل هذه المعلومات إلى المعالجات الأخرى وتستخدم سياسة مبدئية من المستقبل بناءً على هذه التصنيفات لنقل العمليات.",
           "answers": [
@@ -3994,8 +3994,8 @@
         },
         {
           "id": 371,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A process waiting for a spin lock __________.",
           "question_ar": "عملية تنتظر قفل الدوران __________.",
           "answers": [
@@ -4023,8 +4023,8 @@
         },
         {
           "id": 372,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "An adaptive lock is a mutual exclusion lock that __________.",
           "question_ar": "القفل التكيفي هو قفل استبعاد متبادل __________.",
           "answers": [
@@ -4052,8 +4052,8 @@
         },
         {
           "id": 373,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A ________ occurs when two or more processes access a resource in a nondeterministic order, and the outcome depends on the order that the processes access the resource.",
           "question_ar": "________ يحدث عندما تصل عمليتان أو أكثر إلى مورد بترتيب غير محدد، وتعتمد النتيجة على الترتيب الذي تصل به العمليات إلى المورد.",
           "answers": [
@@ -4081,8 +4081,8 @@
         },
         {
           "id": 374,
-          "chapter_en": "Chapter 13",
-          "chapter_ar": "الفصل الثالث عشر",
+          "chapter_en": "Chapter 15",
+          "chapter_ar": "الفصل الخامس عشر",
           "question_en": "A(n) __________ lock is useful for a situation in which__________",
           "question_ar": "قفل __________ مفيد في حالة __________",
           "answers": [
