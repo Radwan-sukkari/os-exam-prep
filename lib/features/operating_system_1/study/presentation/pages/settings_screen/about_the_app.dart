@@ -81,21 +81,6 @@ class AboutTheApp extends StatelessWidget {
                       ),
                       GestureDetector(
                           onTap: () {
-                            launchUrl(Uri.parse("https://wa.me/+000000000000"));
-                          },
-                          child: Transform.flip(
-                            flipX: true,
-                            child: Icon(
-                              PhosphorIcons.whatsappLogo(),
-                              color: Theme.of(context).primaryColor,
-                              size: 45,
-                            ),
-                          )),
-                      SizedBox(
-                        width: width(20),
-                      ),
-                      GestureDetector(
-                          onTap: () {
                             launchUrl(Uri.parse(
                                 "tg://resolve?domain=Radwan_Sukkari"));
                           },
