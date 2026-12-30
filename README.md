@@ -26,7 +26,7 @@
 
 ## My part
 
-All of it: the design, the material and the Flutter app. I made it in 2024 – 2025 to help the students of my year at the University of Aleppo.
+All of it: the design, the material and the Flutter app. I made it in 2024 to help the students of my year at the University of Aleppo.
 
 The questions come from the course and from summaries. I chose them and credited each source.
 
